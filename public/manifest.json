@@ -1,0 +1,45 @@
+{
+    "manifest_version": 3,
+    "name": "Vipassana Voice",
+    "short_name": "Vipassana Voice",
+    "version": "0.3.1",
+    "icons": {
+        "16": "icon16.png",
+        "32": "icon32.png",
+        "64": "icon64.png",
+        "128": "icon128.png"
+    },
+    "description": "Capture speech and insert transcriptions into text fields across the web with a configurable OpenAI-compatible API.",
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "css": [
+                "content.css"
+            ],
+            "run_at": "document_idle",
+            "all_frames": true,
+            "match_about_blank": true
+        }
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_icon": "icon128.png",
+        "default_popup": "index.html"
+    },
+    "permissions": [
+        "storage"
+    ],
+    "optional_host_permissions": [
+        "https://*/*",
+        "http://localhost/*",
+        "http://127.0.0.1/*",
+        "http://[::1]/*"
+    ]
+}

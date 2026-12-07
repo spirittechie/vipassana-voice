@@ -1,0 +1,43 @@
+{
+    "name": "vipassana-voice",
+    "version": "0.3.1",
+    "description": "A mindful voice transcription extension for text fields across the web using a configurable OpenAI-compatible API.",
+    "author": "Project 47",
+    "license": "MIT",
+    "dependencies": {
+        "@emotion/react": "^11.10.6",
+        "@emotion/styled": "^11.10.6",
+        "@mui/material": "^5.11.14",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0"
+    },
+    "devDependencies": {
+        "react-scripts": "5.0.1"
+    },
+    "scripts": {
+        "start": "react-scripts start",
+        "build": "react-scripts build",
+        "test": "react-scripts test",
+        "test:integration": "node scripts/integration-chrome.cjs",
+        "test:integration:reload": "node scripts/integration-extension-reload.cjs",
+        "eject": "react-scripts eject"
+    },
+    "eslintConfig": {
+        "extends": [
+            "react-app",
+            "react-app/jest"
+        ]
+    },
+    "browserslist": {
+        "production": [
+            ">0.2%",
+            "not dead",
+            "not op_mini all"
+        ],
+        "development": [
+            "last 1 chrome version",
+            "last 1 firefox version",
+            "last 1 safari version"
+        ]
+    }
+}

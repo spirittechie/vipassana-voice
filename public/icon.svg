@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Vipassana Voice</title>
+  <desc id="desc">A saffron lotus above a cream audio waveform on an indigo background.</desc>
+  <rect width="128" height="128" rx="26" fill="#312e81"/>
+  <path d="M64 75C49 64 48 47 64 27c16 20 15 37 0 48Z" fill="#fbbf24"/>
+  <path d="M59 79C42 79 31 68 29 48c19 3 31 13 35 29l-5 2Z" fill="#fb7185"/>
+  <path d="M69 79c17 0 28-11 30-31-19 3-31 13-35 29l5 2Z" fill="#fb7185"/>
+  <path d="M64 82C49 88 36 84 26 71c17-5 30-2 38 8 8-10 21-13 38-8-10 13-23 17-38 11Z" fill="#f97316"/>
+  <g stroke="#fff7ed" stroke-width="5" stroke-linecap="round">
+    <path d="M38 101v-8"/>
+    <path d="M51 105V89"/>
+    <path d="M64 109V85"/>
+    <path d="M77 105V89"/>
+    <path d="M90 101v-8"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+Vipassana Voice
+
+This project is an independent fork of Whisper to ChatGPT:
+https://github.com/Ordinath/Whisper_to_ChatGPT
+
+The upstream project was created by Ordinath and is distributed under the MIT
+License. Vipassana Voice acknowledges Ordinath and all upstream contributors;
+the original history is retained separately from the public release snapshot.
+The Vipassana Voice name, visual identity, configuration, and subsequent
+changes belong to this independent fork.
+
+Ubuntu Mono Regular (version 0.80) is Copyright 2011 Canonical Ltd.
+It is distributed under the Ubuntu Font Licence 1.0, reproduced in
+public/licenses/Ubuntu-Font-Licence.txt.

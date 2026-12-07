@@ -1,0 +1,30 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+
+# local configuration and extension signing keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crx
+
+# misc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.zip
+.DS_Store
+
+clogs/
+logs/
